@@ -21,7 +21,8 @@ Subtitle: Passionate about protecting digital systems through threat detection, 
 **GitHub:** [github.com/Sumi-cpu](https://github.com/Sumi-cpu)  
 **Portfolio:** [sumi-cpu.github.io](https://sumi-cpu.github.io/)
 **YouTube:** https://youtu.be/WjKtMKNGqj4
-**Udemy Course:**"https://www.udemy.com/user/sumi-aitken-2/
+**Udemy Course:** https://www.udemy.com/user/sumi-aitken-2/
+**Built an App:** https://sumi-cpu.github.io/Fashion-Fit/ 
 
 ---
 
