@@ -8,14 +8,15 @@
   />
 </div>
 ---
-Title: Aspiring Cyber Security Analyst | IT Professional
-Subtitle: Passionate about protecting digital systems through threat detection, vulnerability management, and security best practices.
+layout: page
+title: Sumi Aitken
+subtitle: Aspiring Cyber Security Analyst | IT Professional
 ---
 
 # Sumi Aitken
 
 **Sydney, NSW**  
-📞 0420 565 363 | ✉️ aitkensumi@gmail.com  
+ ✉️ aitkensumi@gmail.com  
 
 **LinkedIn:** [linkedin.com/in/sumi-aitken-b985a7335](https://linkedin.com/in/sumi-aitken-b985a7335)  
 **GitHub:** [github.com/Sumi-cpu](https://github.com/Sumi-cpu)  
@@ -100,7 +101,7 @@ Safe Security, Sydney (Remote)
 ### Key Projects
 
 - **Fashion Fits: AI Size Recommender for Second-Hand Fashion** – Ignite Their Future AI Innovation Challenge, iSOFT x Macquarie University (Retail sector), 2026
-  - Worked in a team of [number] to design an AI feature that reads clothing tags and gives each item a fit percentage, reducing wrong-size purchases in online second-hand retail
+  - Worked in a team of 5 to design an AI feature that reads clothing tags and gives each item a fit percentage, reducing wrong-size purchases in online second-hand retail
   - Researched the problem and competitors (Garment DNA, True Fit) to define a clear point of difference
   - Built responsible AI into the design: tag-photo-only privacy, honest confidence scoring, respectful language and human oversight
   - Pitched the concept to a panel of industry judges; created the slide deck and Udemy-style course materials
@@ -113,6 +114,7 @@ Safe Security, Sydney (Remote)
 ---
 
 ### Certifications & Awards
+
 -- 💻 Participated in **HackWithInfy Australia 2026**, solving algorithmic problems in Java under time limits
 - Participant – Ignite Their Future: An AI Innovation Challenge, iSOFT Technologies x Macquarie University 2026
 - Pitch Training Certificate of Completion – Macquarie University 2026
@@ -120,13 +122,22 @@ Safe Security, Sydney (Remote)
 - AWS Cloud Practitioner Training (2025)
 - Cyber Security and Ethical Hacking with Kali Linux
 - RED Global Engagement Award – University of Reading, UK
-- Earth51 Responsive AI Training University of Reading, UK 
+- Earth51 Responsive AI Training University of Reading, UK
+
+- ### Industry Engagement
+
+- **Drone Tech Day 2026** (30 November) – Macquarie University and EE Group Australia: talks and live demos on agricultural, enterprise and autonomous drones, drone swarm detection research, and CASA commercial operator certification
+- **AIP Physics in Industry Day: Physics in Government 2026** – CSIRO Lindfield: quantum photonics research, including electro-optic thin-film materials and deployable single-photon sources for quantum communication
+- Australian Cyber Summit 2025 – CyberDaily
+- AWS Build on Trainium Workshop
+- Atlassian ForgeHack 2025
+- Atlassian UniHack 2025
 
 ---  
 ### Course Creation & Instruction
 **Udemy Instructor** – Self-published courses | 2026
 - Designed, scripted, recorded and published online courses on **ISO/IEC 27001:2022** (Information Security Management Systems) and **ISO/IEC 42001:2023** (AI Management Systems) for a global learner audience
 - Created narrated presentations, rewritten training materials and practical examples that explain complex standards in plain language
-- Course titles: [ISO 27001 course title] | [ISO 42001 course title]
+- Course titles: [ISO 27001 - https://www.udemy.com/instructor/course/7316221/manage/promotions/] | [ISO 42001 - https://www.udemy.com/instructor/course/7330349/manage/promotions/].
 - Udemy profile: https://www.udemy.com/user/sumi-aitken-2/
 **Ready to bring strong problem-solving, technical aptitude, and dedication to a cybersecurity role.**
